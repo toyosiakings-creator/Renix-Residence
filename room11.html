@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Apartment | Renix Residence</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #c5d7e6; }
+    a { text-decoration: none; }
+
+    .room-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 1.25rem;
+      background: #2e3135;
+    }
+    .back-link { color: #c9a24d; font-weight: 600; }
+    .room-logo { color: #fff; font-weight: 700; }
+
+    .room-page { max-width: 700px; margin: 0 auto; padding: 1rem; }
+
+    .room-main {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .room-thumbs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 10px 0 20px;
+    }
+    .room-thumbs img {
+      width: 100%;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    h1 { color: #2e3135; }
+    .room-price { color: #a8832f; font-weight: 700; margin: 6px 0 12px; }
+    .room-desc { color: #444; line-height: 1.6; margin-bottom: 20px; }
+
+    .room-book, .room-call {
+      display: block;
+      text-align: center;
+      padding: 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .room-book { background: #c9a24d; color: #111; }
+    .room-call { background: #2e3135; color: #fff; }
+
+    .lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox.open { display: flex; }
+
+.lightbox img {
+  max-width: 94%;
+  max-height: 82vh;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.lb-close, .lb-prev, .lb-next {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 0;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.lb-close { top: 20px; right: 20px; }
+.lb-prev { left: 12px; top: 50%; }
+.lb-next { right: 12px; top: 50%; }
+
+.room-main, .room-thumbs img { cursor: zoom-in; }
+  </style>
+</head>
+<body>
+  <div class="room-header">
+    <a href="index.html#rooms" class="back-link">← Back to rooms</a>
+    <div class="room-logo">Renix Residence</div>
+  </div>
+
+  <main class="room-page">
+    <img class="room-main" id="main-pic" src="room11.jpeg" alt="Studio Apartment">
+
+    <div class="room-thumbs">
+      <img src="gallery5.jpeg" alt="Roomview">
+      <img src="room1.jpeg"alt="Room view">
+      <img src="gallery1.jpeg"alt="Room view">
+      <img src="gallery2.jpeg"alt="Room view">
+      <img src="gallery3.jpeg"alt="Room view">
+      <img src="gallery4.jpeg"alt="Room view"> 
+    </div>
+
+    <h1>Studio Apartment 11</h1>
+    <p class="room-price">₦ 30,000 per night</p>
+    <p class="room-desc">Comfortable Stay.</p>
+
+    <a class="room-book" href="index.html#booking">Check availability</a>
+    <a class="room-call" href="tel:+2348039648082">Call us</a>
+  </main>
+
+ <div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lb-close" aria-label="Close">✕</button>
+  <button class="lb-prev" id="lb-prev" aria-label="Previous"></button>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-next" id="lb-next" aria-label="Next"></button>
+</div> 
+<script src="room.js"></script>
+
+</body>
+</html>

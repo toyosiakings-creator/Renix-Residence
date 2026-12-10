@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renix Residence</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  >
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet"
+  >
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+<main>
+    <section class="hero">
+      <header>
+        <div class="logo">RENIX <span>RESIDENCE</span></div>
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+        <nav class="nav" id="navlinks">
+  <button class="close-btn" id="close-menu" aria-label="Close menu">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <h2 class="nav-title">Menu</h2>
+  <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="#rooms"><i class="fa-solid fa-bed"></i> Rooms</a>
+  <a href="#gallery"><i class="fa-regular fa-images"></i> Gallery</a>
+  <a href="#amenities"><i class="fa-solid fa-concierge-bell"></i> Our Services</a>
+  <a href="#location"><i class="fa-solid fa-location-dot"></i> Get in Touch</a>
+  <a class="nav-cta" href="tel:+2348039648082">Call Us</a>
+</nav>
+      </header>
+      <div>
+        <h1>Your Home Away From Home</h1>
+        <p>Comfortable stays, fully serviced.</p>
+        <div class="hero-buttons">
+          <a href="#rooms" class="b-btn">Book Now</a>
+          <a href="tel:+2348039648082" class="c-btn">Call Us</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="apartments" id="rooms">
+      <h2>Our Rooms</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="room1.jpeg" alt="Room 1">
+          <h3>Studio Apartment 11</h3>
+          <p>₦ 30,000 per night</p>
+          <a href="room11.html" class="view-btn">view</a>
+        </div>
+
+        <div class="card">
+          <img src="room2.jpeg" alt="Room 2">
+          <h3>Studio Apartment 12</h3>
+          <p>₦ 30,000 per night</p>
+          <a href="room12.html" class="view-btn">view</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <h2>Check availability</h2>
+      <form class="search-bar">
+        <div class="search-field">
+          <i class="fa-regular fa-calendar"></i>
+          <div>
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin" name="checkin">
+          </div>
+        </div>
+
+        <div class="search-field">
+          <i class="fa-regular fa-calendar-check"></i>
+          <div>
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout" name="checkout">
+          </div>
+        </div>
+
+        <div class="search-field">
+          <i class="fa-regular fa-user"></i>
+          <div>
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests">
+              <option value="1">1 guest</option>
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="button" class="search-btn" id="check-btn">Search</button>
+      </form>
+
+      <div id="avail-result"></div>
+    </section>
+
+    <section class="amenities" id="amenities">
+      <h2>Amenities</h2>
+      <div class="amenity-list">
+        <div class="amenity">
+          <i class="fa-solid fa-wifi"></i>
+          <p>Wi-Fi</p>
+        </div>
+
+        <div class="amenity">
+          <i class="fa-solid fa-bolt"></i>
+          <p>Power</p>
+        </div>
+
+        <div class="amenity">
+          <i class="fa-solid fa-shield-halved"></i>
+          <p>Security</p>
+        </div>
+
+        <div class="amenity">
+          <i class="fa-solid fa-car"></i>
+          <p>Parking</p>
+        </div>
+
+        <div class="amenity">
+          <i class="fa-solid fa-snowflake"></i>
+          <p>AC</p>
+        </div>
+
+        <div class="amenity">
+          <i class="fa-solid fa-broom"></i>
+          <p>Cleaning</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="room11.jpeg" alt="Living area">
+        <img src="room12.jpeg" alt="Living area">
+        <img src="gallery1.jpeg" alt="Living area">
+        <img src="gallery11.jpeg" alt="Living area">
+        <img src="gallery12.jpeg" alt="Living area">
+        <img src="gallery13.jpeg" alt="Living area">
+        <img src="gallery14.jpeg" alt="Living area">
+        <img src="gallery15.jpeg" alt="Living area">
+        <img src="gallery2.jpeg" alt="Bedroom">
+        <img src="gallery3.jpeg" alt="Kitchen">
+        <img src="gallery4.jpeg" alt="Building entrance at night">
+        <img src="gallery5.jpeg" alt="Living area">
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <form class="review-form" id="review-form" action="https://formspree.io/f/mgayvern" method="POST">
+        <h3>Leave a review</h3>
+        <input type="text" name="name" placeholder="Your name" required>
+        <select name="rating">
+          <option value="5">5 stars - Excellent</option>
+          <option value="4">4 stars - Very good</option>
+          <option value="3">3 stars - Good</option>
+          <option value="2">2 stars - Fair</option>
+          <option value="1">1 star - Poor</option>
+        </select>
+        <textarea name="review" rows="4" placeholder="Tell us about your stay" required></textarea>
+        <button type="submit" class="review-btn">Send review</button>
+        <p id="r-note"></p>
+      </form>
+    </sectison>
+
+    <section class="location" id="location">
+      <div class="container">
+        <h2>Our Location</h2>
+
+        <div class="location-box">
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.0461485559476!2d3.8944900000000002!3d7.460146999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1039f36f572d2fab%3A0x89f07b10ab52a0fc!2sRenix%20Residence%20and%20Apartments!5e0!3m2!1sen!2sng!4v1796661371200!5m2!1sen!2sng"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <div class="contact-info">
+            <h3>Renix Residence</h3>
+            <p>📍 Ibadan, Oyo State, Nigeria</p>
+            <p>📞 +234 803 964 8082</p>
+            <p>✉️Abbeysnight@yahoo.com </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#reviews">Reviews</a>
+    </div>
+
+
+<div class="footer-social">
+  <a href="https://wa.me/2348039648082" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+
+    <p>© 2026 Luxury Service Apartment. All Rights Reserved.</p>
+  </footer>
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lb-close" aria-label="Close">✕</button>
+  <button class="lb-prev" id="lb-prev" aria-label="Previous">‹</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-next" id="lb-next" aria-label="Next">›</button>
+</div>
+  <script src="learn.js"></script>
+</body>
+</html>
