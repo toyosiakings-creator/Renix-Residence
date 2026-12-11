@@ -675,23 +675,37 @@ footer p {
 }
 
 @media (min-width: 901px) {
-  #menu-icon {
-    display: none;
-  }
+  #menu-icon { display: none; }
 
   .nav {
     display: flex;
     flex-direction: row;
+    align-items: center;
     position: static;
     width: auto;
     padding: 0;
     gap: 1.5rem;
     background: none;
+    overflow: visible;
+    animation: none;
   }
 
-  .hero h1 {
-  font-size: 56px;
-}
+  /* hide the phone-only parts */
+  .close-btn,
+  .nav-title,
+  .nav a i,
+  .nav .nav-cta { display: none; }
+
+  .nav a {
+    padding: 0;
+    border: 0;
+    color: #fff;
+    font-size: 1rem;
+  }
+
+  .nav a:hover { color: #c9a24d; }
+
+  .hero h1 { font-size: 56px; }
 }
 
 
